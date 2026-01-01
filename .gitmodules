@@ -1,0 +1,12 @@
+[submodule "kltn_api"]
+	path = kltn_api
+	url = https://github.com/vutran3/kltn_api.git
+[submodule "kltn_app"]
+	path = kltn_app
+	url = https://github.com/vutran3/kltn_app.git
+[submodule "kltn_device"]
+	path = kltn_device
+	url = https://github.com/vutran3/kltn_device.git
+[submodule "kltn_client"]
+	path = kltn_client
+	url = https://github.com/vutran3/kltn_client.git
